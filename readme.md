@@ -15,10 +15,9 @@ The model is binary, looking at active vs decoy drugs between different classes,
 2. Build base CNN and train on the validation set
 3. Use ResNet-18 and fine-tune to Mendeley dataset
 4. Evaluate on test set
+5. Compare Custom CNN with ResNet 18 
 5. Analysis and Discussion
 
 ### Planned Metrics To Report:
-* Accuracy
-* Precision
 * F1-score
 * ROC-AUC
