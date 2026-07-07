@@ -6,6 +6,9 @@ __pycache__/
 # C extensions
 *.so
 
+# pytorch output extension
+*.pth
+
 # Distribution / packaging
 .Python
 build/
@@ -216,3 +219,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+notebooks/outputs/best_model.pth
