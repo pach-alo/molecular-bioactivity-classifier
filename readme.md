@@ -25,8 +25,8 @@ pip install torch torchvision matplotlib pillow numpy
 5. Analysis and Discussion
 
 ## Results
-Custom CNN | Best validation accuracy: 67.6%
-ResNet-18  | Best validation accuracy: TBD
+Custom CNN | Best validation accuracy: 67.6% | Train time: 3m 34.7s  | Epoch converged at: 3
+ResNet-18  | Best validation accuracy: 97.3% | Train time: 5m 5.5s   | Epoch converged at: 7
 
 Custom CNN displayed heavy overfitting from epoch 3 onwards
 
